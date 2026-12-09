@@ -70,6 +70,6 @@ echo "Updating formulae and tests"
 /usr/bin/sed -i '' -e "s/sha256 \"${oldLinuxX8664SHA}\"/sha256 \"${newLinuxX8664SHA}\"/" "./Formula/captain.rb"
 /usr/bin/sed -i '' -e "s/sha256 \"${oldLinuxX8664SHA}\"/sha256 \"${newLinuxX8664SHA}\"/" "./Formula/captain@1.rb"
 
-/usr/bin/sed -i '' -e "s/version: \"${oldVersion}\"/version: \"${newVersion}\"/" "./.github/workflows/captain-ci.yml"
+/usr/bin/sed -i '' -E -e "s/(formula: captain(@1)?, version: )\"${oldVersion}\"/\1\"${newVersion}\"/" "./.rwx/ci.yml"
 
 echo "Done!"
