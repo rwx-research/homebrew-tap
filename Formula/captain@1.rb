@@ -1,20 +1,20 @@
 class CaptainAT1 < Formula
   desc "Captain can detect and quarantine flaky tests, automatically retry failed tests, partition files for parallel execution, and more"
   homepage "https://www.rwx.com/captain"
-  version "2.9.2"
+  version "2.10.1"
 
   if OS.mac?
     if Hardware::CPU.intel?
       url "https://releases.captain.build/v#{version}/darwin/x86_64/captain", user_agent: :fake
-      sha256 "f1c066ab163704d002c1f37285336546e91e074f74bf14deddad1f6f4c060bbb"
+      sha256 "7c670ec126490f0ec712da3e13dbe53106037c6788ed5fa3a4e77565d5845a8a"
     elsif Hardware::CPU.arm?
       url "https://releases.captain.build/v#{version}/darwin/aarch64/captain", user_agent: :fake
-      sha256 "9eacae6ae1f325ce4b8c18b61e33da40871d0ac5a9fa11db2b6d2f2f5ed12f8e"
+      sha256 "a7967adaa725f7c6d555fa89f977900bfd3d00c0845444dcef7638e9c519748d"
     end
   else
     if Hardware::CPU.intel?
       url "https://releases.captain.build/v#{version}/linux/x86_64/captain", user_agent: :fake
-      sha256 "493a089613adc58dbc59d1b580946f8fe96ec781dd89eec316c39d6368888379"
+      sha256 "e6707261bbe7510d1bd279c176926c935b86a7bafe070f9d3f226abec1d67100"
     end
   end
 
