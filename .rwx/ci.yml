@@ -34,8 +34,8 @@ tasks:
       values: &formulas
         - { formula: abq, version: "1.10.0" }
         - { formula: abq@1, version: "1.10.0" }
-        - { formula: captain, version: "2.10.2" }
-        - { formula: captain@1, version: "2.10.2" }
+        - { formula: captain, version: "2.10.3" }
+        - { formula: captain@1, version: "2.10.3" }
         - { formula: mint, version: "1.7.0" }
     env:
       FORMULA: ${{ parallel.formula }}
